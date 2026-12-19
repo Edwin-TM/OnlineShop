@@ -1,0 +1,13 @@
+{
+  "name": "urban-threads",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Urban Threads streetwear storefront",
+  "scripts": {
+    "start": "node server.js",
+    "seed:firestore": "node scripts/seed-firestore.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

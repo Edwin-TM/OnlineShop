@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Urban Threads — relaxed streetwear for campus, the commute and the weekend.">
+  <title>Urban Threads | Own Your Streets</title>
+  <link rel="icon" type="image/jpeg" href="image/cap-1.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-home">
+  <header class="site-header">
+    <a class="logo" href="index.html">URBAN<span>THREADS</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart <span class="badge" id="cart-count">0</span></a>
+      <span class="nav-user" id="nav-user" hidden></span>
+      <a href="login.html"><span id="nav-login">Login</span></a>
+      <button class="link-btn" id="nav-logout" hidden>Log out</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Urban Threads · Est. 2026</p>
+        <h1>Own your<br><em>streets.</em></h1>
+        <p>Relaxed fits and everyday staples for campus, the commute and the weekend. Made to be worn, not babied.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="shop.html">Shop the drop</a>
+          <a class="text-link" href="shop.html?category=Accessories">Finish the look →</a>
+        </div>
+        <p class="hero-note">Free delivery on orders over R200 · Easy returns</p>
+      </div>
+      <div class="hero-art">
+        <span class="sticker sticker-round">New<br>drop</span>
+        <img src="image/hero.jpeg" alt="Streetwear hoodie styled against a bold circle">
+        <span class="sticker sticker-tag">Wear it out</span>
+      </div>
+    </section>
+
+    <section class="section home-categories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark">Start here</p>
+          <h2>Shop by category</h2>
+        </div>
+        <p class="section-lead">Pick the one that feels like you.</p>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="shop.html?category=Hoodies">
+          <img src="image/hoodie-1.jpeg" alt="Oversized hoodie">
+          <span>Hoodies</span>
+        </a>
+        <a class="tile" href="shop.html?category=T-shirts">
+          <img src="image/tee-1.jpeg" alt="Boxy logo T-shirt">
+          <span>T-shirts</span>
+        </a>
+        <a class="tile" href="shop.html?category=Sneakers">
+          <img src="image/sneaker-1.jpeg" alt="Low-top sneakers">
+          <span>Sneakers</span>
+        </a>
+        <a class="tile" href="shop.html?category=Accessories">
+          <img src="image/cap-1.jpeg" alt="Six-panel cap">
+          <span>Accessories</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <p class="logo">URBAN<span>THREADS</span></p>
+        <p>Streetwear for students and young creatives. Own your streets.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Account</a>
+      </nav>
+    </div>
+    <p class="footer-fine">© 2026 Urban Threads · Dilo tsa today chomie!!</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/cart.js"></script>
+</body>
+</html>

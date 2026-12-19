@@ -1,0 +1,98 @@
+[
+  {
+    "id": "hoodie-oversized",
+    "name": "Oversized Hoodie",
+    "price": 49.99,
+    "category": "Hoodies",
+    "description": "Soft cotton hoodie in an oversized fit.",
+    "imageURL": "image/hoodie-1.jpeg"
+  },
+  {
+    "id": "hoodie-campus",
+    "name": "Campus Fleece Hoodie",
+    "price": 44.99,
+    "category": "Hoodies",
+    "description": "Brushed fleece with a roomy front pocket.",
+    "imageURL": "image/hoodie-2.jpeg"
+  },
+  {
+    "id": "hoodie-cloud",
+    "name": "Cloud White Hoodie",
+    "price": 54.99,
+    "category": "Hoodies",
+    "description": "Heavyweight hoodie in a clean off-white.",
+    "imageURL": "image/hoodie-3.jpeg"
+  },
+  {
+    "id": "tee-boxy",
+    "name": "Boxy Logo Tee",
+    "price": 19.99,
+    "category": "T-shirts",
+    "description": "Relaxed boxy cut in heavyweight cotton.",
+    "imageURL": "image/tee-1.jpeg"
+  },
+  {
+    "id": "tee-midnight",
+    "name": "Midnight Tee",
+    "price": 17.99,
+    "category": "T-shirts",
+    "description": "Everyday black tee that layers well.",
+    "imageURL": "image/tee-2.jpeg"
+  },
+  {
+    "id": "tee-concrete",
+    "name": "Concrete Grey Tee",
+    "price": 18.99,
+    "category": "T-shirts",
+    "description": "Washed grey tee with a dropped shoulder.",
+    "imageURL": "image/tee-3.jpeg"
+  },
+  {
+    "id": "sneaker-night",
+    "name": "Night Runner Sneakers",
+    "price": 89.99,
+    "category": "Sneakers",
+    "description": "Cushioned low-tops in black with a white sole.",
+    "imageURL": "image/sneaker-1.jpeg"
+  },
+  {
+    "id": "sneaker-court",
+    "name": "Court Classic Sneakers",
+    "price": 74.99,
+    "category": "Sneakers",
+    "description": "Clean white sneakers that go with anything.",
+    "imageURL": "image/sneaker-2.jpeg"
+  },
+  {
+    "id": "sneaker-street",
+    "name": "Street Trainer",
+    "price": 79.99,
+    "category": "Sneakers",
+    "description": "Grey trainers with a grippy rubber sole.",
+    "imageURL": "image/sneaker-3.jpeg"
+  },
+  {
+    "id": "cap-six",
+    "name": "Six-Panel Cap",
+    "price": 16.99,
+    "category": "Accessories",
+    "description": "Adjustable cotton twill cap.",
+    "imageURL": "image/cap-1.jpeg"
+  },
+  {
+    "id": "beanie-rib",
+    "name": "Ribbed Beanie",
+    "price": 14.99,
+    "category": "Accessories",
+    "description": "Warm knit beanie with a folded cuff.",
+    "imageURL": "image/beanie-1.jpeg"
+  },
+  {
+    "id": "tote-carry",
+    "name": "Carry-All Tote",
+    "price": 22.99,
+    "category": "Accessories",
+    "description": "Sturdy canvas tote with room for your books.",
+    "imageURL": "image/tote-1.jpeg"
+  }
+]

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in or create an Urban Threads account.">
+  <title>Login | Urban Threads</title>
+  <link rel="icon" type="image/jpeg" href="image/cap-1.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-login">
+  <header class="site-header">
+    <a class="logo" href="index.html">URBAN<span>THREADS</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart <span class="badge" id="cart-count">0</span></a>
+      <span class="nav-user" id="nav-user" hidden></span>
+      <a href="login.html" aria-current="page"><span id="nav-login">Login</span></a>
+      <button class="link-btn" id="nav-logout" hidden>Log out</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="page-banner banner-pink">
+        <div>
+          <p class="eyebrow eyebrow-dark">Come on in</p>
+          <h1>Your account</h1>
+          <p>One login, one cart, all your favourites in one place.</p>
+        </div>
+        <span class="banner-sticker" aria-hidden="true">Hey!<br>there</span>
+      </div>
+
+      <p class="message" id="auth-message" role="alert"></p>
+
+      <div class="panel account" id="account-panel" hidden>
+        <p>You are logged in as <strong id="account-name"></strong></p>
+        <div class="actions">
+          <a class="btn btn-accent" href="shop.html">Keep shopping</a>
+          <a class="btn" href="cart.html">View cart</a>
+          <button class="btn btn-outline" id="logout-btn">Log out</button>
+        </div>
+      </div>
+
+      <div class="auth-forms" id="auth-forms" hidden>
+        <form class="panel form-login" id="login-form" novalidate>
+          <h2>Log in</h2>
+          <p class="form-note">Welcome back. Let's get you back to the good stuff.</p>
+          <label>Email <input type="email" name="email" autocomplete="email" placeholder="you@example.com"></label>
+          <label>Password <input type="password" name="password" autocomplete="current-password" placeholder="Your password"></label>
+          <button class="btn" type="submit">Log in</button>
+          <button class="link-btn" type="button" id="reset-password">Forgot password?</button>
+        </form>
+
+        <form class="panel form-register" id="register-form" novalidate>
+          <h2>Create account</h2>
+          <p class="form-note">New here? It takes about ten seconds.</p>
+          <label>Name <input type="text" name="name" autocomplete="name" placeholder="Your name"></label>
+          <label>Email <input type="email" name="email" autocomplete="email" placeholder="you@example.com"></label>
+          <label>Password (6+ characters) <input type="password" name="password" autocomplete="new-password" placeholder="Make it a good one"></label>
+          <label>Confirm password <input type="password" name="confirm" autocomplete="new-password" placeholder="Type it again"></label>
+          <button class="btn btn-accent" type="submit">Sign up</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <p class="logo">URBAN<span>THREADS</span></p>
+        <p>Streetwear for students and young creatives. Own your streets.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Account</a>
+      </nav>
+    </div>
+    <p class="footer-fine">© 2026 Urban Threads · Dilo tsa today chomie!!</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/cart.js"></script>
+</body>
+</html>
